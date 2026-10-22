@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'charmer_groups.dart';
+part 'charmer_guide.dart';
+part 'charmer_labels.dart';
+part 'charmer_passives.dart';
+part 'charmer_skills.dart';
+part 'charmer_skills_chaotic_assistance_06.dart';
+part 'charmer_skills_dark_prism_01.dart';
+part 'charmer_skills_goading_07.dart';
+part 'charmer_skills_oppression_03.dart';
+part 'charmer_skills_otherworldly_blessing_04.dart';
+part 'charmer_skills_otherworldly_fire_05.dart';
+part 'charmer_skills_weakness_02.dart';
+part 'charmer_talents.dart';
+part 'charmer_talents_chaotic_assistance_03.dart';
+part 'charmer_talents_chaotic_assistance_04.dart';
+part 'charmer_talents_combat_healing_01.dart';
+part 'charmer_talents_eye_of_darkness_02.dart';

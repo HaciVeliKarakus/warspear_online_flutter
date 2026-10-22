@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'warden_groups.dart';
+part 'warden_guide.dart';
+part 'warden_labels.dart';
+part 'warden_passives.dart';
+part 'warden_skills.dart';
+part 'warden_skills_defense_mastery_05.dart';
+part 'warden_skills_fortification_04.dart';
+part 'warden_skills_natural_resistance_07.dart';
+part 'warden_skills_powerful_blow_01.dart';
+part 'warden_skills_punishment_03.dart';
+part 'warden_skills_warden_s_protection_06.dart';
+part 'warden_skills_warden_s_spirit_02.dart';
+part 'warden_talents.dart';
+part 'warden_talents_block_master_03.dart';
+part 'warden_talents_powerful_blow_04.dart';
+part 'warden_talents_shield_throw_02.dart';
+part 'warden_talents_warden_s_spirit_01.dart';

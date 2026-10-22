@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'death_knight_groups.dart';
+part 'death_knight_guide.dart';
+part 'death_knight_labels.dart';
+part 'death_knight_passives.dart';
+part 'death_knight_skills.dart';
+part 'death_knight_skills_blood_protection_07.dart';
+part 'death_knight_skills_dark_shield_03.dart';
+part 'death_knight_skills_provocation_02.dart';
+part 'death_knight_skills_secret_reserves_06.dart';
+part 'death_knight_skills_sharp_shadow_05.dart';
+part 'death_knight_skills_steel_hurricane_04.dart';
+part 'death_knight_skills_thorn_of_death_01.dart';
+part 'death_knight_talents.dart';
+part 'death_knight_talents_dark_shield_04.dart';
+part 'death_knight_talents_exhalation_of_darkness_02.dart';
+part 'death_knight_talents_sacrificial_pact_03.dart';
+part 'death_knight_talents_threads_of_darkness_01.dart';

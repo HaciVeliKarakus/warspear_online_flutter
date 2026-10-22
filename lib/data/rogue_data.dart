@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'rogue_groups.dart';
+part 'rogue_guide.dart';
+part 'rogue_labels.dart';
+part 'rogue_passives.dart';
+part 'rogue_skills.dart';
+part 'rogue_skills_dodging_02.dart';
+part 'rogue_skills_extermination_05.dart';
+part 'rogue_skills_furiousness_07.dart';
+part 'rogue_skills_merciless_strike_01.dart';
+part 'rogue_skills_poison_blades_04.dart';
+part 'rogue_skills_ruthlessness_06.dart';
+part 'rogue_skills_stealth_03.dart';
+part 'rogue_talents.dart';
+part 'rogue_talents_extermination_02.dart';
+part 'rogue_talents_ricochet_03.dart';
+part 'rogue_talents_ricochet_04.dart';
+part 'rogue_talents_stealth_01.dart';

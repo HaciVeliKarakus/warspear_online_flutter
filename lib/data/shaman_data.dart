@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'shaman_groups.dart';
+part 'shaman_guide.dart';
+part 'shaman_labels.dart';
+part 'shaman_passives.dart';
+part 'shaman_skills.dart';
+part 'shaman_skills_ball_lightning_01.dart';
+part 'shaman_skills_earth_protection_02.dart';
+part 'shaman_skills_earthquake_03.dart';
+part 'shaman_skills_fire_totem_04.dart';
+part 'shaman_skills_healing_totem_06.dart';
+part 'shaman_skills_totem_of_weakness_07.dart';
+part 'shaman_skills_tribe_ritual_05.dart';
+part 'shaman_talents.dart';
+part 'shaman_talents_ball_lightning_04.dart';
+part 'shaman_talents_earth_protection_01.dart';
+part 'shaman_talents_energy_field_02.dart';
+part 'shaman_talents_shamanic_cleansing_03.dart';

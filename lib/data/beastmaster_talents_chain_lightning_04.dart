@@ -1,0 +1,95 @@
+part of 'beastmaster_data.dart';
+
+const beastmasterTalentsPart4 = <Talent>[
+  Talent(
+    id: "assassins_chain_lightning",
+    name: "Chain Lightning +",
+    description: "Increases the power of the skill by 2.5% / 5% of the character's Physical Power and by 4% / 8% of the character's Magic Power.",
+    icon: "assets/icons/beastmaster/chain_lightning.png",
+    groupId: "assassins",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassins_cure",
+    name: "Cure +",
+    description: "Adds 0.75% / 1.5% to the healing gained from the skill based on maximum health.",
+    icon: "assets/icons/beastmaster/cure.png",
+    groupId: "assassins",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassins_soul_connection",
+    name: "Soul Connection +",
+    description: "Increases the healing power of the skill by 0.15% / 0.25%.",
+    icon: "assets/icons/beastmaster/soul_connection.png",
+    groupId: "assassins",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassins_confluence",
+    name: "Confluence",
+    description: "When the Moon Monster makes a successful auto-attack, Confluence is applied to the character for 12 sec, increasing Physical Power by 0.5% and Magic Power by 0.7%. Stacking this effect increases Physical Power by 0.5% (up to 4%) and Magic Power by 0.7% (up to 5.6%) and refreshes its duration.",
+    icon: "assets/icons/beastmaster/talent_confluence.png",
+    groupId: "assassins",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassins_inner_unity",
+    name: "Inner Unity",
+    description: "Reduces the damage taken by the Moon Monster by 1% for every 10% of the character's remaining health. Also reduces the damage taken by the character by 1% for every 10% of the Moon Monster's remaining health. When both the character's and the Moon Monster's health drop below 50% of maximum, the damage taken by the Moon Monster is reduced by 1% for every 10% of the character's missing health, and the damage taken by the character is reduced by 1% for every 10% of the Moon Monster's missing health.",
+    icon: "assets/icons/beastmaster/talent_inner_unity.png",
+    groupId: "assassins",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_moon_touch",
+    name: "Moon Touch +",
+    description: "The skill's effect increases the damage taken by the target from the Moon Monster by an additional 0.75% / 1.5%.",
+    icon: "assets/icons/beastmaster/moon_touch.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_chain_lightning",
+    name: "Chain Lightning +",
+    description: "Increases the power of the skill by 2.5% / 5% of the character's Physical Power and by 4% / 8% of the character's Magic Power.",
+    icon: "assets/icons/beastmaster/chain_lightning.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_moon_blessing",
+    name: "Moon Blessing +",
+    description:
+        "Adds 0.5% / 1% to the Penetration gained from the skill's effect.",
+    icon: "assets/icons/beastmaster/moon_blessing.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_bestial_rampage",
+    name: "Bestial Rampage +",
+    description:
+        "Increases the duration of the skill's effect by 0.3 / 0.6 sec.",
+    icon: "assets/icons/beastmaster/bestial_rampage.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_confluence",
+    name: "Confluence",
+    description: "When the Moon Monster makes a successful auto-attack, Confluence is applied to the character for 12 sec, increasing Physical Power by 0.5% and Magic Power by 0.7%. Stacking this effect increases Physical Power by 0.5% (up to 4%) and Magic Power by 0.7% (up to 5.6%) and refreshes its duration.",
+    icon: "assets/icons/beastmaster/talent_confluence.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mages_predatory_bond",
+    name: "Predatory Bond",
+    description: "Using a class skill applies Predatory Bond to the Moon Monster for 14 sec, increasing Attack Strength and Penetration by 4% of the character's. Reapplying the effect increases the bonus by 4% (up to 16%) and refreshes its duration.",
+    icon: "assets/icons/beastmaster/talent_predatory_bond.png",
+    groupId: "mages",
+    kind: TalentKind.guild,
+  ),
+
+];

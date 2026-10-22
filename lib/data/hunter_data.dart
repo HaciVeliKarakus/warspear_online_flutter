@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'hunter_groups.dart';
+part 'hunter_guide.dart';
+part 'hunter_labels.dart';
+part 'hunter_passives.dart';
+part 'hunter_skills.dart';
+part 'hunter_skills_arrow_of_silence_05.dart';
+part 'hunter_skills_combat_stance_03.dart';
+part 'hunter_skills_fatal_shot_01.dart';
+part 'hunter_skills_hunter_s_mark_06.dart';
+part 'hunter_skills_mountain_blessing_07.dart';
+part 'hunter_skills_poisoned_arrow_02.dart';
+part 'hunter_skills_sapping_shot_04.dart';
+part 'hunter_talents.dart';
+part 'hunter_talents_arrow_of_silence_03.dart';
+part 'hunter_talents_hunter_s_agility_01.dart';
+part 'hunter_talents_hunter_s_agility_02.dart';
+part 'hunter_talents_mountain_instincts_04.dart';

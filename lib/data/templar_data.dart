@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'templar_groups.dart';
+part 'templar_guide.dart';
+part 'templar_labels.dart';
+part 'templar_passives.dart';
+part 'templar_skills.dart';
+part 'templar_skills_blame_01.dart';
+part 'templar_skills_combat_support_03.dart';
+part 'templar_skills_deity_statue_05.dart';
+part 'templar_skills_heaven_s_power_06.dart';
+part 'templar_skills_reverse_flow_02.dart';
+part 'templar_skills_solar_mark_07.dart';
+part 'templar_skills_touch_of_truth_04.dart';
+part 'templar_talents.dart';
+part 'templar_talents_deity_statue_04.dart';
+part 'templar_talents_grace_01.dart';
+part 'templar_talents_relentless_defender_02.dart';
+part 'templar_talents_touch_of_truth_03.dart';

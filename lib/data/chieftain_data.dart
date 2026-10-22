@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'chieftain_groups.dart';
+part 'chieftain_guide.dart';
+part 'chieftain_labels.dart';
+part 'chieftain_passives.dart';
+part 'chieftain_skills.dart';
+part 'chieftain_skills_bear_endurance_02.dart';
+part 'chieftain_skills_bestial_wrath_06.dart';
+part 'chieftain_skills_blow_of_the_spirits_01.dart';
+part 'chieftain_skills_pack_support_07.dart';
+part 'chieftain_skills_plague_curse_04.dart';
+part 'chieftain_skills_rugged_hide_05.dart';
+part 'chieftain_skills_thrashing_03.dart';
+part 'chieftain_talents.dart';
+part 'chieftain_talents_eagle_eye_04.dart';
+part 'chieftain_talents_frenzy_02.dart';
+part 'chieftain_talents_thrashing_03.dart';
+part 'chieftain_talents_wolf_alacrity_01.dart';

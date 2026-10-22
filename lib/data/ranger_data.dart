@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'ranger_groups.dart';
+part 'ranger_guide.dart';
+part 'ranger_labels.dart';
+part 'ranger_passives.dart';
+part 'ranger_skills.dart';
+part 'ranger_skills_beast_trap_03.dart';
+part 'ranger_skills_bitterness_06.dart';
+part 'ranger_skills_evasion_02.dart';
+part 'ranger_skills_explosive_trap_04.dart';
+part 'ranger_skills_piercing_anger_07.dart';
+part 'ranger_skills_point_shooting_05.dart';
+part 'ranger_skills_powerful_shot_01.dart';
+part 'ranger_talents.dart';
+part 'ranger_talents_evasion_01.dart';
+part 'ranger_talents_piercing_anger_02.dart';
+part 'ranger_talents_ranger_s_blessing_04.dart';
+part 'ranger_talents_scatter_shot_03.dart';

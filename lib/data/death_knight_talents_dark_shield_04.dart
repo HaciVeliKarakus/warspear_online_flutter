@@ -1,0 +1,77 @@
+part of 'death_knight_data.dart';
+
+const deathKnightTalentsPart4 = <Talent>[
+  Talent(
+    id: "assassin_s_guild_dark_shield",
+    name: "Dark Shield +",
+    description: "Düşman Penetration'ya verilen cezayı ilave 0,03 \\ %0,06 artırır.",
+    icon: "assets/icons/death_knight/25.png",
+    groupId: "assassin_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassin_s_guild_healing_ichor",
+    name: "Healing Ichor",
+    description: "Alınan hasarın %15'i oranında karakteri iyileştirmek için %20 şans verir. Bu şans, karakterin Health Steal değerinin her %4'ü için %1,5 artar.",
+    icon: "assets/icons/death_knight/02.png",
+    groupId: "assassin_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "assassin_s_guild_dark_retaliation",
+    name: "Dark Retaliation",
+    description: "Karaktere auto-attack veya instant damage skill 6 kez vurulursa, saldırgan aynı konumdaysa 1,5 saniye boyunca Stun alır, ancak bu yalnızca 2 saniyede bir gerçekleşebilir. Saldırgan aynı konumda değilse, 7 yard içindeki rastgele bir düşman bunun yerine Stun alacaktır.",
+    icon: "assets/icons/death_knight/12.png",
+    groupId: "assassin_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_aura_of_hatred",
+    name: "Aura of Hatred +",
+    description: "Skill etkisinden kazanılan karakterin Accuracy değerine 0,5 \\ 1% ekler.",
+    icon: "assets/icons/death_knight/32.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_thorn_of_death",
+    name: "Thorn of Death +",
+    description: "Skilin gücünü, karakterin Fiziksel Gücünün 3,75 \\ %7,5'i kadar artırır.",
+    icon: "assets/icons/death_knight/18.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_steel_hurricane",
+    name: "Steel Hurricane +",
+    description: "Skilin gücünü, karakterin Fiziksel Gücünün %2,5 \\ 5'i ve karakterin Büyü Gücünün 5 \\ %10'u kadar artırır.",
+    icon: "assets/icons/death_knight/38.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_saturation",
+    name: "Saturation +",
+    description: "Skillnin etkisine %1,5 \\ 3 ekler.",
+    icon: "assets/icons/death_knight/03.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_healing_ichor",
+    name: "Healing Ichor",
+    description: "Alınan hasarın %15'i oranında karakteri iyileştirmek için %20 şans verir. Bu şans, karakterin Health Steal değerinin her %4'ü için %1,5 artar.",
+    icon: "assets/icons/death_knight/02.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+  Talent(
+    id: "mage_s_guild_unholiness",
+    name: "Unholiness",
+    description: "Karakterin kalan sağlığının her %10'u için alınan hasarı %0,6 azaltır. Health Steal dahil olmak üzere alınan iyileştirme, karakterin eksik sağlığının her %10'u için %1,5 artar.",
+    icon: "assets/icons/death_knight/20.png",
+    groupId: "mage_s_guild",
+    kind: TalentKind.guild,
+  ),
+
+];

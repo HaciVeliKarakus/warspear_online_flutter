@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'druid_groups.dart';
+part 'druid_guide.dart';
+part 'druid_labels.dart';
+part 'druid_passives.dart';
+part 'druid_skills.dart';
+part 'druid_skills_barkskin_02.dart';
+part 'druid_skills_elemental_support_07.dart';
+part 'druid_skills_insect_swarm_03.dart';
+part 'druid_skills_invigorating_stream_05.dart';
+part 'druid_skills_lightning_bolt_01.dart';
+part 'druid_skills_punitive_roots_06.dart';
+part 'druid_skills_tornado_04.dart';
+part 'druid_talents.dart';
+part 'druid_talents_barkskin_01.dart';
+part 'druid_talents_elemental_support_04.dart';
+part 'druid_talents_healing_barrier_02.dart';
+part 'druid_talents_invigorating_stream_03.dart';

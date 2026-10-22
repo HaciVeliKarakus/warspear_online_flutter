@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'warlock_groups.dart';
+part 'warlock_guide.dart';
+part 'warlock_labels.dart';
+part 'warlock_passives.dart';
+part 'warlock_skills.dart';
+part 'warlock_skills_arrow_of_darkness_01.dart';
+part 'warlock_skills_dark_circle_02.dart';
+part 'warlock_skills_dark_seal_07.dart';
+part 'warlock_skills_fear_03.dart';
+part 'warlock_skills_grimoire_05.dart';
+part 'warlock_skills_restful_might_06.dart';
+part 'warlock_skills_shadow_sphere_04.dart';
+part 'warlock_talents.dart';
+part 'warlock_talents_arrow_of_darkness_01.dart';
+part 'warlock_talents_grimoire_02.dart';
+part 'warlock_talents_life_drain_03.dart';
+part 'warlock_talents_shadow_sphere_04.dart';

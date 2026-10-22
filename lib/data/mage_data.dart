@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'mage_groups.dart';
+part 'mage_guide.dart';
+part 'mage_labels.dart';
+part 'mage_passives.dart';
+part 'mage_skills.dart';
+part 'mage_skills_aura_of_fire_07.dart';
+part 'mage_skills_ethereal_barrier_04.dart';
+part 'mage_skills_fireball_01.dart';
+part 'mage_skills_frostbolt_05.dart';
+part 'mage_skills_roaring_flame_06.dart';
+part 'mage_skills_stone_shards_02.dart';
+part 'mage_skills_sun_armor_03.dart';
+part 'mage_talents.dart';
+part 'mage_talents_blazing_ground_02.dart';
+part 'mage_talents_fireball_01.dart';
+part 'mage_talents_fireball_03.dart';
+part 'mage_talents_roaring_flame_04.dart';

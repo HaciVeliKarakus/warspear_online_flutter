@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'beastmaster_groups.dart';
+part 'beastmaster_guide.dart';
+part 'beastmaster_labels.dart';
+part 'beastmaster_passives.dart';
+part 'beastmaster_skills.dart';
+part 'beastmaster_skills_back_to_the_roots_07.dart';
+part 'beastmaster_skills_chain_lightning_03.dart';
+part 'beastmaster_skills_double_concentration_05.dart';
+part 'beastmaster_skills_forest_aura_06.dart';
+part 'beastmaster_skills_moon_touch_01.dart';
+part 'beastmaster_skills_order_to_attack_02.dart';
+part 'beastmaster_skills_soul_connection_04.dart';
+part 'beastmaster_talents.dart';
+part 'beastmaster_talents_chain_lightning_04.dart';
+part 'beastmaster_talents_moon_touch_01.dart';
+part 'beastmaster_talents_moonlight_03.dart';
+part 'beastmaster_talents_soul_connection_02.dart';

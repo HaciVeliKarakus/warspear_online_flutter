@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'necromancer_groups.dart';
+part 'necromancer_guide.dart';
+part 'necromancer_labels.dart';
+part 'necromancer_passives.dart';
+part 'necromancer_skills.dart';
+part 'necromancer_skills_acid_rain_06.dart';
+part 'necromancer_skills_ancient_seal_03.dart';
+part 'necromancer_skills_gift_of_rebirth_07.dart';
+part 'necromancer_skills_nightmares_02.dart';
+part 'necromancer_skills_panic_05.dart';
+part 'necromancer_skills_poison_spittle_01.dart';
+part 'necromancer_skills_poisonous_shield_04.dart';
+part 'necromancer_talents.dart';
+part 'necromancer_talents_acid_rain_03.dart';
+part 'necromancer_talents_bone_shield_01.dart';
+part 'necromancer_talents_poisonous_shield_02.dart';
+part 'necromancer_talents_poisonous_shield_04.dart';

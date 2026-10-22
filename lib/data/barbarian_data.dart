@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'barbarian_groups.dart';
+part 'barbarian_guide.dart';
+part 'barbarian_labels.dart';
+part 'barbarian_passives.dart';
+part 'barbarian_skills.dart';
+part 'barbarian_skills_charge_03.dart';
+part 'barbarian_skills_combat_fury_04.dart';
+part 'barbarian_skills_last_wish_05.dart';
+part 'barbarian_skills_scream_of_fury_07.dart';
+part 'barbarian_skills_stone_skin_06.dart';
+part 'barbarian_skills_strong_blow_01.dart';
+part 'barbarian_skills_taunt_02.dart';
+part 'barbarian_talents.dart';
+part 'barbarian_talents_barbarian_nature_02.dart';
+part 'barbarian_talents_charge_01.dart';
+part 'barbarian_talents_roar_04.dart';
+part 'barbarian_talents_scream_of_fury_03.dart';

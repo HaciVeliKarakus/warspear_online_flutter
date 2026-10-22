@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'priest_groups.dart';
+part 'priest_guide.dart';
+part 'priest_labels.dart';
+part 'priest_passives.dart';
+part 'priest_skills.dart';
+part 'priest_skills_elusive_threat_04.dart';
+part 'priest_skills_harad_s_tears_01.dart';
+part 'priest_skills_healing_touch_03.dart';
+part 'priest_skills_mystic_mark_06.dart';
+part 'priest_skills_redemption_05.dart';
+part 'priest_skills_resurrection_07.dart';
+part 'priest_skills_truce_02.dart';
+part 'priest_talents.dart';
+part 'priest_talents_harad_s_tears_02.dart';
+part 'priest_talents_harad_s_tears_04.dart';
+part 'priest_talents_holy_shield_01.dart';
+part 'priest_talents_truce_03.dart';

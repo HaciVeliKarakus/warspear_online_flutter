@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'paladin_groups.dart';
+part 'paladin_guide.dart';
+part 'paladin_labels.dart';
+part 'paladin_passives.dart';
+part 'paladin_skills.dart';
+part 'paladin_skills_aura_of_light_03.dart';
+part 'paladin_skills_harad_s_banner_04.dart';
+part 'paladin_skills_harad_s_call_05.dart';
+part 'paladin_skills_paladin_s_prayer_07.dart';
+part 'paladin_skills_persuasion_02.dart';
+part 'paladin_skills_purifying_01.dart';
+part 'paladin_skills_sacred_shield_06.dart';
+part 'paladin_talents.dart';
+part 'paladin_talents_aura_of_light_01.dart';
+part 'paladin_talents_harad_s_banner_03.dart';
+part 'paladin_talents_harad_s_banner_04.dart';
+part 'paladin_talents_sun_seal_02.dart';

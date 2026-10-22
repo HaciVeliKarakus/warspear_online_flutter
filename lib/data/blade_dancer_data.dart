@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'blade_dancer_groups.dart';
+part 'blade_dancer_guide.dart';
+part 'blade_dancer_labels.dart';
+part 'blade_dancer_passives.dart';
+part 'blade_dancer_skills.dart';
+part 'blade_dancer_skills_blade_power_06.dart';
+part 'blade_dancer_skills_counterattack_05.dart';
+part 'blade_dancer_skills_flash_strike_01.dart';
+part 'blade_dancer_skills_hamstring_03.dart';
+part 'blade_dancer_skills_magic_transformation_04.dart';
+part 'blade_dancer_skills_mark_of_the_blade_07.dart';
+part 'blade_dancer_skills_parry_02.dart';
+part 'blade_dancer_talents.dart';
+part 'blade_dancer_talents_mark_of_the_blade_02.dart';
+part 'blade_dancer_talents_parry_01.dart';
+part 'blade_dancer_talents_parry_03.dart';
+part 'blade_dancer_talents_strike_hurricane_04.dart';

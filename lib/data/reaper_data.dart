@@ -1,0 +1,19 @@
+import '../models/guide.dart';
+
+part 'reaper_groups.dart';
+part 'reaper_guide.dart';
+part 'reaper_labels.dart';
+part 'reaper_passives.dart';
+part 'reaper_skills.dart';
+part 'reaper_skills_chains_of_the_underworld_03.dart';
+part 'reaper_skills_delayed_death_04.dart';
+part 'reaper_skills_evisceration_01.dart';
+part 'reaper_skills_explosion_of_chaos_06.dart';
+part 'reaper_skills_hand_of_the_underworld_05.dart';
+part 'reaper_skills_otherworldly_dash_02.dart';
+part 'reaper_skills_revenge_07.dart';
+part 'reaper_talents.dart';
+part 'reaper_talents_evisceration_01.dart';
+part 'reaper_talents_evisceration_02.dart';
+part 'reaper_talents_exaltation_04.dart';
+part 'reaper_talents_hand_of_the_underworld_03.dart';

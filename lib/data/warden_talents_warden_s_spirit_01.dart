@@ -1,0 +1,95 @@
+part of 'warden_data.dart';
+
+const wardenTalentsPart1 = <Talent>[
+
+  Talent(
+    id: "small_wardens_spirit",
+    name: "Warden's Spirit +",
+    description: "Adds 5% to the skill's effect.",
+    icon: "assets/icons/wardens_spirit.png",
+    groupId: "small",
+    kind: TalentKind.small,
+  ),
+  Talent(
+    id: "small_shocking_blow",
+    name: "Shocking Blow +",
+    description:
+        "Increases the duration of the skill's effect by 0.3 / 0.6 / 1 sec.",
+    icon: "assets/icons/shocking_blow.png",
+    groupId: "small",
+    kind: TalentKind.small,
+  ),
+  Talent(
+    id: "small_powerful_lunge",
+    name: "Powerful Lunge +",
+    description: "Increases the power of the skill by 3% / 6% / 9% of the character's Physical Power.",
+    icon: "assets/icons/powerful_lunge.png",
+    groupId: "small",
+    kind: TalentKind.small,
+  ),
+  Talent(
+    id: "small_natural_resistance",
+    name: "Natural Resistance +",
+    description: "Adds 2% to the skill's effect.",
+    icon: "assets/icons/natural_resistance.png",
+    groupId: "small",
+    kind: TalentKind.small,
+  ),
+  Talent(
+    id: "key_crowd_inspiration",
+    name: "Crowd Inspiration",
+    description: "Warden's Spirit now extends its effect to 4 allies within 4 yards. When the effect wears off, affected allies gain Protective Field, absorbing 20% of the damage taken by them while under Warden's Spirit.",
+    icon: "assets/icons/talent_crowd_inspiration.png",
+    groupId: "key",
+    kind: TalentKind.key,
+  ),
+  Talent(
+    id: "key_thrill_of_the_hunt",
+    name: "Thrill of the Hunt",
+    description: "While Stealing Power is active, each successful auto-attack buffs the character for 5 sec, increasing Accuracy by 12% and the duration of the skill by 4 sec.",
+    icon: "assets/icons/talent_thrill_of_the_hunt.png",
+    groupId: "key",
+    kind: TalentKind.key,
+  ),
+  Talent(
+    id: "key_inner_harmony",
+    name: "Inner Harmony",
+    description: "Natural Resistance reduces the duration of harmful effects applied to the character by 2% and the duration of control effects by 1% for every 5% of the character's Resistance.",
+    icon: "assets/icons/talent_inner_harmony.png",
+    groupId: "key",
+    kind: TalentKind.key,
+  ),
+  Talent(
+    id: "key_weakening_cover",
+    name: "Weakening Cover",
+    description: "When the character takes damage while under Fortification, the attacker is debuffed for 4.5 sec, losing 4.5% of Penetration and 15% of movement speed.",
+    icon: "assets/icons/talent_weakening_cover.png",
+    groupId: "key",
+    kind: TalentKind.key,
+  ),
+  Talent(
+    id: "unbridled_will_fortification",
+    name: "Fortification +",
+    description: "Adds 1% / 2% / 3% to the skill's effect.",
+    icon: "assets/icons/fortification.png",
+    groupId: "unbridled_will",
+    kind: TalentKind.branch,
+  ),
+  Talent(
+    id: "unbridled_will_block_master",
+    name: "Block Master +",
+    description: "Increases the base healing power of the skill by 3%.",
+    icon: "assets/icons/defense_mastery.png",
+    groupId: "unbridled_will",
+    kind: TalentKind.branch,
+  ),
+  Talent(
+    id: "unbridled_will_wardens_protection",
+    name: "Warden's Protection +",
+    description: "Adds 3% to the skill's effect.",
+    icon: "assets/icons/wardens_protection.png",
+    groupId: "unbridled_will",
+    kind: TalentKind.branch,
+  ),
+
+];
